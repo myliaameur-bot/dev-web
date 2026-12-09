@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="css/style.css">
+<head>
+<body>
+
+    
+    <header>
+  <a href="index.html">Portfolio</a>
+  <nav>
+    <ul>
+      <li><a href="index.html">Accueil</a></li>
+      <li><a href="projet.html">Projets</a></li>
+      <li><a href="contact.html">Contact</a></li>
+    </ul>
+  </nav>
+</header>
+    <main>
+        <h2>contactez moi</h2>
+        <form id="contact">
+        <label for="nom">Nom</label><br />
+        <input type="text" name="nom" id="nom" /><br />
+ 
+        <label for="email">Email</label><br />
+        <input type="email" name="email" id="email" required/><br />
+ 
+        <label for="age">Age</label> <br>
+        <input type="number" name="age" id="age" min="18" max="99"> <br>
+ 
+        <label for="arrondissement">Arrondissement</label><br>
+        <select name="arrondissement" id="arrondissement">
+          <option value="1">1er</option>
+          <option value="2">2eme</option>
+          <option value="3">3eme</option>
+          <option value="4">4eme</option>
+          <option value="5">5eme</option>
+        </select> <br>
+ 
+        <label>Vous etes intéréssé par</label> <br>
+        <input type="checkbox" name="besoin" id="formation"><label for="formation">Une formation</label>  <br>
+        <input type="checkbox" name="besoin" id="developpement"><label for="developpement">Du développement</label> <br>
+        <input type="checkbox" name="besoin" id="consulting"><label for="consulting">Du consulting</label> <br>
+ 
+        <label>Vous etes</label> <br>
+        <input type="radio" name="statut" id="etudiant"><label for="etudiant">étudiant</label> <br>
+        <input type="radio" name="statut" id="salarie"><label for="salarie">salarié</label> <br>
+        <input type="radio" name="statut" id="chomeur"><label for="chomeur">chomeur</label> <br>
+ 
+        <label for="message">Message</label> <br>
+        <textarea name="message" id="message"></textarea> <br>
+ 
+        <button type="submit">Envoyer</button>
+      </form>
+    </main>
+    <footer>
+        <p>© 2026 Ameur Mylia - Portfolio</p>
+    </footer>
+</body>
+</html>

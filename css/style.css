@@ -1,0 +1,199 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+/* ===== Cours 3 - Page 10 : les images ne débordent jamais ===== */
+img {
+    max-width: 100%;
+    height: auto;
+}
+
+/* ===== Cours 1 - Page 18 : la charte dans des variables ===== */
+:root {
+    --violet: #1b0b35;
+    --violet-fonce: #503080;
+    --texte: #2d1d47;
+    --fond: #caafdb;
+}
+
+/* ===== Cours 1 - Pages 6 et 12 : police et couleurs du site ===== */
+body {
+    font-family: Arial, sans-serif;
+    font-size: 18px;
+    line-height: 1.5;
+    color: var(--texte);
+    background-color: var(--fond);
+}
+
+/* ===== Cours 1 - Page 6 : titres ===== */
+h1, h2 {
+    color: var(--violet);
+    margin-bottom: 15px;
+}
+
+/* ===== Cours 2 - Page 15 : page limitée à 960px et centrée ===== */
+main {
+    max-width: 960px;
+    margin: 0 auto;
+    padding: 24px;
+}
+
+/* ===== Cours 2 - Pages 5, 8 et 9 : header et menu (Flexbox) ===== */
+header {
+    background-color: var(--violet);
+    padding: 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+/* Cours 1 - Page 9 : sélecteur descendant */
+header a {
+    color: white;
+    text-decoration: none;
+}
+
+nav ul {
+    display: flex;
+    gap: 24px;
+    list-style: none;
+}
+
+.présentation {
+    display: flex;
+    align-items: center;
+    gap: 32px;
+}
+
+/* Cours 1 - Pages 7 et 13 : la photo */
+.photo {
+    width: 250px;
+    height: 250px;
+    border: 5px solid var(--violet);
+    border-radius: 50%;
+}
+
+/* ===== Cours 1 - Page 14 ===== */
+section {
+    margin-bottom: 30px;
+}
+
+.competences {
+    list-style: none;
+}
+
+.competences li {
+    display: inline-block;
+    background-color: var(--violet);
+    color: white;
+    padding: 10px 20px;
+    border-radius: 30px;
+    margin: 5px;
+}
+
+
+.projets {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+}
+
+/* ===== Cours 1 - Pages 7 et 14 : une carte projet ===== */
+.projet {
+    background-color: white;
+    border: 3px solid var(--violet);
+    border-radius: 15px;
+    padding: 20px;
+    /* Cours 2 - Page 12 : le lien « Voir le projet » poussé en bas */
+    display: flex;
+    flex-direction: column;
+}
+
+.projet h3 {
+    color: var(--violet-fonce);
+    margin-top: 0;
+    margin-bottom: 10px;
+}
+
+.projet a {
+    margin-top: auto;
+    color: var(--violet-fonce);
+}
+
+/* ===== Cours 3 - Page 8 : la carte vedette sur 2 colonnes ===== */
+.projet.vedette {
+    grid-column: span 2;
+}
+
+/* ===== Cours 2 - Page 14 : le formulaire ===== */
+form {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+form button {
+    align-self: flex-end;
+}
+
+/* ===== Cours 1 - Page 17 : le bouton ===== */
+button {
+    background-color: var(--violet);
+    color: white;
+    border: none;
+    padding: 10px 24px;
+    border-radius: 6px;
+    font-size: 18px;
+}
+
+button:hover {
+    background-color: var(--violet-fonce);
+}
+
+/* ===== Cours 1 - Page 8 : sélecteur d'id, le formulaire en carte ===== */
+   #contact {
+    max-width: 600px;
+    margin: 0 auto;
+    background-color: white;
+    padding: 24px;
+    border: 3px solid var(--violet);
+    border-radius: 15px;
+}
+
+/* ===== Cours 1 - Pages 6 et 14 : le pied de page ===== */
+footer {
+    background-color: var(--violet);
+    color: white;
+    padding: 15px;
+    margin-top: 30px;
+}
+
+/* ===== Cours 3 - Pages 11, 12 et 13 : media query, TOUJOURS EN BAS ===== */
+@media (max-width: 768px) {
+
+    header {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 12px;
+    }
+
+    .presentation {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    .projets {
+        grid-template-columns: 1fr;
+    }
+
+    /* la vedette ne doit plus demander 2 colonnes quand il n'y en a qu'une */
+    .projet.vedette {
+        grid-column: auto;
+    }
+}
+li{
+    margin-bottom: 10px;
+}
+
