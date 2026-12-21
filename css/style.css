@@ -296,4 +296,125 @@ body.sombre .form-control {
     background-color: #30203d;
     color: white;
 }
+.mes-liens {
+    background: white;
+    border: 2px solid var(--violet-fonce);
+    border-radius: 15px;
+    padding: 20px;
+    max-width: 600px;
+    margin: 20px auto;
+    color: var(--texte);
+}
+
+.mes-liens h2 {
+    color: var(--violet);
+    margin-bottom: 15px;
+}
+
+.mes-liens p {
+    margin-bottom: 12px;
+}
+
+.mes-liens a {
+    display: inline-block;
+    background: var(--violet-fonce);
+    color: white;
+    padding: 8px 12px;
+    border-radius: 8px;
+    text-decoration: none;
+}
+
+.mes-liens a:hover {
+    background: var(--violet);
+    color: white;
+}
+main:has(.contact-section) {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    align-items: start;
+    gap: 30px;
+    max-width: 1200px;
+    margin: 30px auto;
+    padding: 20px;
+}
+
+main > .contact-section,
+main > .mes-liens {
+    width: 100%;
+    max-width: none;
+    margin: 0;
+    min-width: 0;
+}
+
+
+.contact-section .container,
+.contact-section .col-md-8 {
+    width: 100%;
+    max-width: none;
+}
+
+.contact-card,
+main > .mes-liens {
+    background: white;
+    border: 2px solid var(--violet-fonce);
+    border-radius: 15px;
+    padding: 25px;
+}
+
+
+@media (max-width: 768px) {
+    main:has(.contact-section) {
+        grid-template-columns: 1fr;
+    }
+}
+main > .mes-liens {
+    align-self: center;
+}
+body.sombre .mes-liens {
+    background-color: #30203d;
+    color: white;
+    border: 2px solid #a855a8;
+}
+
+body.sombre .mes-liens h2 {
+    color: white;
+}
+
+body.sombre .mes-liens p {
+    color: white;
+}
+
+body.sombre .mes-liens a {
+    background-color: #803080;
+    color: white;
+}
+.parcours,
+.mes-competences,
+.objectifs {
+    background-color: white;
+    border: 2px solid var(--violet);
+    border-radius: 15px;
+    padding: 25px;
+    margin-bottom: 25px;
+    color: var(--texte);
+}
+
+.parcours h2,
+.mes-competences h2,
+.objectifs h2 {
+    color: var(--violet);
+    margin-bottom: 15px;
+}
+body.sombre .parcours,
+body.sombre .mes-competences,
+body.sombre .objectifs {
+    background-color: #30203d;
+    color: white;
+}
+
+body.sombre .parcours h2,
+body.sombre .mes-competences h2,
+body.sombre .objectifs h2 {
+    color: white;
+}
 
